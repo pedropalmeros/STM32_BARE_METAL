@@ -1,7 +1,7 @@
-05:04:53 **** Incremental Build of configuration Debug for project 02_Turn_on_led ****
+05:25:24 **** Incremental Build of configuration Debug for project 03_library ****
 make -j16 all 
-arm-none-eabi-size  02_Turn_on_led.elf 
+arm-none-eabi-size  03_library.elf 
    text	   data	    bss	    dec	    hex	filename
-    744	      0	   1568	   2312	    908	02_Turn_on_led.elf
+    744	      0	   1568	   2312	    908	03_library.elf
 Finished building: default.size.stdout
  
