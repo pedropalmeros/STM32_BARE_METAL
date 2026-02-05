@@ -55,3 +55,9 @@ Command-line arguments:  -os win32 -ws win32 -arch x86_64
 
 !ENTRY org.eclipse.cdt.core 1 0 2026-02-05 05:18:26.583
 !MESSAGE Indexed '03_library' (3 sources, 53 headers) in 0.203 sec: 1,954 declarations; 2,863 references; 0 unresolved inclusions; 2 syntax errors; 2 unresolved names (0.042%)
+
+!ENTRY org.eclipse.cdt.core 1 0 2026-02-05 05:28:23.216
+!MESSAGE Indexed '04_BSSR_BSRR' (3 sources, 60 headers) in 0.353 sec: 2,665 declarations; 3,722 references; 3 unresolved inclusions; 30 syntax errors; 581 unresolved names (8.3%)
+
+!ENTRY org.eclipse.cdt.core 1 0 2026-02-05 05:29:03.103
+!MESSAGE Indexed '05_INPUTS' (3 sources, 60 headers) in 0.292 sec: 2,666 declarations; 3,730 references; 3 unresolved inclusions; 30 syntax errors; 581 unresolved names (8.3%)
