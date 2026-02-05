@@ -1,0 +1,71 @@
+#include "stm32f4xx.h"
+#include "stm32f401xe.h"
+#include <stdint.h>
+
+#define GPIOAEN		(1U<<0)
+#define PIN5		(1U<<5)
+#define	LED_PIN		PIN5
+
+/* TODO: set all bits from PORTA as outputs
+ * Modify GPIOA->MODER
+ * | 31 | 30 | 29 | 28 | 29 | 28 | 27 | 26 | 25 | 24 | 23 | 22 | 21 | 20 |
+ * GPIOA->MODER = 0b010101010101010101010101010101
+ */
+
+void delay();
+
+int main(void)
+{
+	RCC->AHB1ENR |= GPIOAEN;
+
+	GPIOA->MODER = 0b010101010101010101010101010101;
+
+	GPIOA->ODR = 0;
+
+	while(1){
+		int32_t myVal = 0;
+		GPIOA->ODR = 0;
+		delay();
+		for(int i=0 ; i<=15 ; i++){
+			myVal = (1U<<i);
+			GPIOA->ODR = myVal;
+			delay();
+		}
+		GPIOA->ODR = 0b00000000000000000000000000000000; // 0
+		delay();
+		GPIOA->ODR = 0b00000000000000000000000000000001; // 1
+		delay();
+		GPIOA->ODR = 0b00000000000000000000000000000010; // 2
+		delay();
+		GPIOA->ODR = 0b00000000000000000000000000000100; // 3
+		delay();
+		GPIOA->ODR = 0b00000000000000000000000000001000; // 4
+		delay();
+		GPIOA->ODR = 0b00000000000000000000000000010000; // 5
+		delay();
+		GPIOA->ODR = 0b00000000000000000000000000100000; // 6
+		delay();
+		GPIOA->ODR = 0b00000000000000000000000001000000; // 7
+		delay();
+		GPIOA->ODR = 0b00000000000000000000000010000000; // 8
+		delay();
+		GPIOA->ODR = 0b00000000000000000000000100000000; // 9
+		delay();
+		GPIOA->ODR = 0b00000000000000000000001000000000; // 10
+		delay();
+		GPIOA->ODR = 0b00000000000000000000010000000000; // 12
+		delay();
+		GPIOA->ODR = 0b00000000000000000000100000000000; // 13
+		delay();
+		GPIOA->ODR = 0b00000000000000000001000000000000; // 14
+		delay();
+		GPIOA->ODR = 0b00000000000000000010000000000000; // 15
+		delay();
+		GPIOA->ODR = 0b00000000000000000100000000000000; // 16
+		delay();
+	}
+}
+
+void delay(){
+	for(int i=0; i<1000000;i++){}
+}

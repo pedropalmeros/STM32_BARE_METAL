@@ -61,3 +61,24 @@ Command-line arguments:  -os win32 -ws win32 -arch x86_64
 
 !ENTRY org.eclipse.cdt.core 1 0 2026-02-05 05:29:03.103
 !MESSAGE Indexed '05_INPUTS' (3 sources, 60 headers) in 0.292 sec: 2,666 declarations; 3,730 references; 3 unresolved inclusions; 30 syntax errors; 581 unresolved names (8.3%)
+!SESSION 2026-02-05 07:14:31.069 -----------------------------------------------
+eclipse.buildId=Version 1.19.0
+java.version=21.0.3
+java.vendor=Eclipse Adoptium
+BootLoader constants: OS=win32, ARCH=x86_64, WS=win32, NL=en_US
+Command-line arguments:  -os win32 -ws win32 -arch x86_64
+
+!ENTRY com.st.stm32cube.ide.mcu.informationcenter 4 4 2026-02-05 07:14:52.442
+!MESSAGE CubeMX plugin appears to be active, Log4j initialization might be too late.
+
+!ENTRY com.st.stm32cube.ide.mcu.informationcenter 1 1 2026-02-05 07:14:52.442
+!MESSAGE Log4j2 initialized with config file C:\NUCLEO_F401_STUDENTS\STM32_BARE_METAL\WS\.metadata\.log4j2.xml
+
+!ENTRY com.st.stm32cube.ide.mcu.ide 1 1 2026-02-05 07:14:57.699
+!MESSAGE Started RMI Server, listening on port 41337
+
+!ENTRY org.eclipse.cdt.core 1 0 2026-02-05 08:04:23.328
+!MESSAGE Indexed '06_Rutina_01' (5 sources, 60 headers) in 0.897 sec: 2,724 declarations; 3,818 references; 3 unresolved inclusions; 30 syntax errors; 581 unresolved names (8.2%)
+
+!ENTRY org.eclipse.cdt.core 1 0 2026-02-05 08:58:12.873
+!MESSAGE Indexed '07_Rutina_2' (3 sources, 60 headers) in 0.362 sec: 2,669 declarations; 3,845 references; 4 unresolved inclusions; 30 syntax errors; 582 unresolved names (8.2%)
