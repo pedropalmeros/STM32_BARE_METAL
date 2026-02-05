@@ -1,0 +1,10 @@
+05:04:53 **** Incremental Build of configuration Debug for project 02_Turn_on_led ****
+make -j16 all 
+arm-none-eabi-size  02_Turn_on_led.elf 
+   text	   data	    bss	    dec	    hex	filename
+    744	      0	   1568	   2312	    908	02_Turn_on_led.elf
+Finished building: default.size.stdout
+ 
+
+05:04:53 Build Finished. 0 errors, 0 warnings. (took 141ms)
+
